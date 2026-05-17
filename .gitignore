@@ -1,0 +1,9 @@
+# Claude Code local settings
+.claude/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Local dev server logs
+/tmp/travel-server.log
